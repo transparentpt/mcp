@@ -38,7 +38,7 @@ const SERVICES = [
   { name: "Cars in stock", desc: "Used cars ready to view in Portugal.", url: `${SITE_URL}/${DEFAULT_LANG}/carros` },
   { name: "Import to order", desc: "Source & import a specific car from German/EU auctions, legalized and delivered.", url: `${SITE_URL}/${DEFAULT_LANG}/import` },
   { name: "Car sourcing", desc: "We find the best option for you in Portugal or abroad.", url: `${SITE_URL}/${DEFAULT_LANG}/sourcing` },
-  { name: "Auction buying", desc: "We bid for you at professional auctions (Auto1 etc.).", url: `${SITE_URL}/${DEFAULT_LANG}/auction` },
+  { name: "Auction buying", desc: "We bid for you at professional auctions (Auto1, BCA and others).", url: `${SITE_URL}/${DEFAULT_LANG}/auction` },
   { name: "We buy / trade-in your car", desc: "Free valuation, fast fair payout.", url: `${SITE_URL}/${DEFAULT_LANG}/sell` },
   { name: "ISV & IUC calculators", desc: "Free Portuguese car-tax estimates.", url: `${SITE_URL}/${DEFAULT_LANG}/isv` },
   { name: "Car legalisation (car already in Portugal)", desc: "Fixed service fee; ISV and state fees paid separately at real cost.", url: `${SITE_URL}/${DEFAULT_LANG}/legalizacao` },
